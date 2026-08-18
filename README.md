@@ -1,3 +1,5 @@
+
+
 # <center>Gungnir</center>
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/ChinaLHR/Gungnir/blob/master/LICENSE)
@@ -10,7 +12,7 @@
 
 ### 特征
 - 基于zookeeper的服务注册与服务发现
-- 服务端支持多种序列化协议：Hessian、Kryo、Protobuf
+- 服务端支持多种序列化协议：Hessian、Kryo、Protostuff
 - 服务端支持多种软负载均衡策略：轮询、随机、加权轮询、加权随机、一致性哈希
 - 整合Spring Boot，支持使用注解与XML进行服务的发布与引入
 - 服务端支持Filter机制，基于guava RateLimit实现服务限流，支持自定义Filter
